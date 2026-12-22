@@ -25,9 +25,9 @@ skills    • next.js, astro, laravel, typescript,
             tailwindcss, payloadcms
 learning  • angular, vue.js, luau, roblox
 
-repos     • 28 (contributed: 6)
-commits   • 1287
-issues    • 379
+repos     • 28 (contributed: 7)
+commits   • 1319
+issues    • 402
 stars     • 228
 ```
 
