@@ -26,7 +26,7 @@ skills    • next.js, astro, laravel, typescript,
 learning  • angular, vue.js, luau, roblox
 
 repos     • 28 (contributed: 6)
-commits   • 1307
+commits   • 1310
 issues    • 351
 stars     • 228
 ```
