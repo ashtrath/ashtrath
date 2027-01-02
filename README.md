@@ -27,7 +27,7 @@ learning  • angular, vue.js, luau, roblox
 
 repos     • 28 (contributed: 6)
 commits   • 1330
-issues    • 440
+issues    • 447
 stars     • 228
 ```
 
